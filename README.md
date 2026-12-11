@@ -1,2 +1,1 @@
-# cow-theory
-Combinatorics on Words formalized in Rocq. 
+# Combinatorics on Words - Theory
